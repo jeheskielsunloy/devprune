@@ -1,0 +1,12 @@
+[package]
+name = "devprune-tui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+chrono.workspace = true
+crossterm.workspace = true
+devprune-core = { path = "../devprune-core" }
+ratatui.workspace = true

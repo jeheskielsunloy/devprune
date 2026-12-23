@@ -1,0 +1,18 @@
+[package]
+name = "devprune-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "devprune"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+chrono.workspace = true
+clap.workspace = true
+devprune-core = { path = "../devprune-core" }
+devprune-tui = { path = "../devprune-tui" }
+serde_json.workspace = true
+toml.workspace = true
